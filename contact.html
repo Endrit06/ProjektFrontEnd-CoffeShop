@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - CoffeeShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>☕ CoffeeShop</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you!</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Get in Touch</h2>
+                        <p>Have a question or feedback? Fill out the form and we'll get back to you as soon as possible.</p>
+                        
+                        <div class="info-item">
+                            <h3>📍 Address</h3>
+                            <p>123 Coffee Street<br>Brew City, BC 12345</p>
+                        </div>
+                        
+                        <div class="info-item">
+                            <h3>📞 Phone</h3>
+                            <p>(555) 123-4567</p>
+                        </div>
+                        
+                        <div class="info-item">
+                            <h3>✉️ Email</h3>
+                            <p>info@coffeeshop.com</p>
+                        </div>
+                        
+                        <div class="info-item">
+                            <h3>🕒 Hours</h3>
+                            <p>Monday - Friday: 7:00 AM - 8:00 PM<br>
+                            Saturday - Sunday: 8:00 AM - 9:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form" onsubmit="handleContactSubmit(event)">
+                            <div class="form-group">
+                                <label for="contactName">Full Name *</label>
+                                <input type="text" id="contactName" name="name" required>
+                                <span class="error-message" id="contactNameError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactEmail">Email *</label>
+                                <input type="email" id="contactEmail" name="email" required>
+                                <span class="error-message" id="contactEmailError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactPhone">Phone</label>
+                                <input type="tel" id="contactPhone" name="phone">
+                                <span class="error-message" id="contactPhoneError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactSubject">Subject *</label>
+                                <input type="text" id="contactSubject" name="subject" required>
+                                <span class="error-message" id="contactSubjectError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage">Message *</label>
+                                <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                                <span class="error-message" id="contactMessageError"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                            <div id="contactSuccess" class="success-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CoffeeShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
+

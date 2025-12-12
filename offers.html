@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers - CoffeeShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>☕ CoffeeShop</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="offers.html" class="active">Offers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Special Offers</h1>
+                <p>Don't miss out on these amazing deals!</p>
+            </div>
+        </section>
+
+        <section class="offers-section">
+            <div class="container">
+                <div class="offers-grid">
+                    <div class="offer-card featured">
+                        <div class="offer-badge">Limited Time</div>
+                        <h2>Buy 2 Get 1 Free</h2>
+                        <p class="offer-description">Purchase any two bags of coffee and get a third one absolutely free! Mix and match any products.</p>
+                        <p class="offer-validity">Valid until: December 31, 2024</p>
+                        <button class="btn btn-primary">Shop Now</button>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="offer-badge">New Customer</div>
+                        <h2>20% Off First Order</h2>
+                        <p class="offer-description">New to CoffeeShop? Get 20% off your first purchase. Use code: WELCOME20</p>
+                        <p class="offer-validity">Valid for new customers only</p>
+                        <button class="btn btn-secondary">Apply Code</button>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="offer-badge">Weekend Special</div>
+                        <h2>Free Shipping</h2>
+                        <p class="offer-description">Free shipping on all orders over $50. Available every weekend!</p>
+                        <p class="offer-validity">Every Friday - Sunday</p>
+                        <button class="btn btn-secondary">Shop Now</button>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="offer-badge">Loyalty Program</div>
+                        <h2>Earn Rewards</h2>
+                        <p class="offer-description">Join our loyalty program and earn points with every purchase. Redeem points for discounts!</p>
+                        <p class="offer-validity">Ongoing</p>
+                        <button class="btn btn-secondary">Join Now</button>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="offer-badge">Bundle Deal</div>
+                        <h2>Coffee Starter Pack</h2>
+                        <p class="offer-description">Get our curated starter pack with 3 different coffee varieties for just $35. Save $10!</p>
+                        <p class="offer-validity">Limited stock</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="offer-badge">Seasonal</div>
+                        <h2>Holiday Blend Special</h2>
+                        <p class="offer-description">Our special holiday blend is back! Get 15% off this seasonal favorite.</p>
+                        <p class="offer-validity">Until supplies last</p>
+                        <button class="btn btn-secondary">Shop Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CoffeeShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - CoffeeShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>☕ CoffeeShop</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to CoffeeShop</h1>
+                <p>Experience the finest coffee from around the world</p>
+                <a href="products.html" class="btn btn-primary">Explore Our Products</a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Why Choose CoffeeShop?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌱</div>
+                        <h3>Premium Quality</h3>
+                        <p>We source only the finest coffee beans from sustainable farms worldwide.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">☕</div>
+                        <h3>Expert Roasting</h3>
+                        <p>Our master roasters bring out the perfect flavor in every batch.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">❤️</div>
+                        <h3>Made with Love</h3>
+                        <p>Every cup is crafted with passion and attention to detail.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Products Preview -->
+        <section class="popular-products">
+            <div class="container">
+                <h2 class="section-title">Popular Products</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">☕</div>
+                        <h3>Espresso Blend</h3>
+                        <p class="price">$12.99</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">☕</div>
+                        <h3>Arabica Premium</h3>
+                        <p class="price">$15.99</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">☕</div>
+                        <h3>Colombian Gold</h3>
+                        <p class="price">$14.99</p>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="products.html" class="btn btn-secondary">View All Products</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CoffeeShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

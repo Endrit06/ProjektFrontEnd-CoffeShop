@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - CoffeeShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>☕ CoffeeShop</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Products</h1>
+                <p>Discover our premium coffee collection</p>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <div class="container">
+                <div class="products-grid">
+                    <div class="product-card-large">
+                        <div class="product-image-large">☕</div>
+                        <div class="product-info">
+                            <h3>Espresso Blend</h3>
+                            <p class="product-description">A rich and bold blend perfect for espresso lovers. Notes of dark chocolate and caramel.</p>
+                            <p class="price">$12.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-large">
+                        <div class="product-image-large">☕</div>
+                        <div class="product-info">
+                            <h3>Arabica Premium</h3>
+                            <p class="product-description">Smooth and aromatic with hints of berries and citrus. Our most popular single-origin coffee.</p>
+                            <p class="price">$15.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-large">
+                        <div class="product-image-large">☕</div>
+                        <div class="product-info">
+                            <h3>Colombian Gold</h3>
+                            <p class="product-description">Well-balanced with a bright acidity and notes of nuts and caramel. Medium roast perfection.</p>
+                            <p class="price">$14.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-large">
+                        <div class="product-image-large">☕</div>
+                        <div class="product-info">
+                            <h3>Ethiopian Yirgacheffe</h3>
+                            <p class="product-description">Light and floral with complex fruity notes. A true specialty coffee experience.</p>
+                            <p class="price">$16.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-large">
+                        <div class="product-image-large">☕</div>
+                        <div class="product-info">
+                            <h3>Italian Roast</h3>
+                            <p class="product-description">Dark and intense with a smoky finish. Perfect for those who love strong coffee.</p>
+                            <p class="price">$13.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-large">
+                        <div class="product-image-large">☕</div>
+                        <div class="product-info">
+                            <h3>Decaf House Blend</h3>
+                            <p class="product-description">All the flavor without the caffeine. Smooth and satisfying for any time of day.</p>
+                            <p class="price">$11.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CoffeeShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
